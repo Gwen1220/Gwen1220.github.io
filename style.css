@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light;
+  --ink: #282925;
+  --muted: #565c58;
+  --link: #285e82;
+  --rule: #d9dcd8;
+}
+* { box-sizing: border-box; }
+html { background: #fefefc; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 1.125rem/1.62 Georgia, 'Times New Roman', serif;
+}
+.page { width: min(100% - 3rem, 44rem); margin: 0 auto; }
+header { padding: 2.55rem 0 2.2rem; }
+nav { display: flex; align-items: baseline; flex-wrap: wrap; gap: .35rem 1.5rem; }
+nav a { padding-block: .15rem; }
+nav a[aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .17em; }
+a:hover { color: #153d59; text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+h1, h2, h3, p, figure { margin: 0; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.1rem); line-height: 1.15; letter-spacing: -.03em; }
+h2 { font-size: 1.42rem; line-height: 1.28; letter-spacing: -.015em; }
+p + p { margin-top: .95rem; }
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 15rem;
+  grid-template-areas: "name portrait" "bio portrait";
+  gap: 1rem 2.5rem;
+  align-items: start;
+}
+.intro h1 { grid-area: name; }
+.bio { grid-area: bio; }
+.portrait { grid-area: portrait; }
+.portrait img { aspect-ratio: 4 / 5; object-fit: cover; }
+figure { text-align: center; }
+figure img { width: 100%; height: auto; display: block; }
+figure a, .dance-photos a { display: block; }
+figure a img, .dance-photos img { border-radius: 3px; }
+figcaption { margin-top: .55rem; color: var(--muted); font-size: .93rem; font-style: italic; }
+.contact { display: flex; gap: 1.1rem; margin-top: 1.4rem; font-size: 1.03rem; }
+.research article { padding: 1.5rem 0; }
+.research article + article { border-top: 1px solid var(--rule); }
+.research article:last-child { padding-bottom: 0; }
+.authors, .venue { font-size: 1rem; line-height: 1.5; margin-top: .4rem; }
+.venue { color: var(--muted); margin-top: .08rem; }
+.summary { margin-top: .8rem; }
+.paper-link { display: inline-block; margin-top: .55rem; font-size: 1rem; }
+.surface-example { width: 9rem; margin-top: 1rem; text-align: left; }
+.surface-example img { max-height: 5.75rem; object-fit: contain; object-position: left; }
+.poster-photo { width: min(100%, 16rem); margin-top: 1.25rem; text-align: left; }
+.dance { margin-top: 2.5rem; }
+.dance p, .about-row p { margin-top: 1rem; }
+.dance-photos {
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+.dance-photos img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.about-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  gap: 2.5rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 2.75rem;
+  margin-top: 3.25rem;
+}
+.cat-photo img { aspect-ratio: 1 / 1.2; object-fit: cover; object-position: 50% 73%; border-radius: 3px; }
+footer { margin-top: 4rem; padding: .95rem 0 2rem; border-top: 1px solid var(--rule); font-size: .9rem; color: var(--muted); }
+@media (max-width: 38rem) {
+  .page { width: min(100% - 2.5rem,44rem); }
+  header { padding: 1.65rem 0 1.7rem; }
+  nav { gap: .25rem 1.05rem; }
+  .intro { grid-template-columns: 1fr 7.5rem; grid-template-areas: "name portrait" "bio bio"; align-items: center; }
+  .about-row { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2rem; margin-top: 2.5rem; }
+  .about-row figure { max-width: 18rem; }
+  .dance-photos { gap: .75rem; margin-top: 1.5rem; }
+  .cat-photo { width: min(100%, 16.75rem); }
+  footer { margin-top: 1.9rem; }
+}

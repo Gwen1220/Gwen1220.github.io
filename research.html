@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Two papers on CAD surfaces and mesh quality, with summaries and links to the published abstracts.">
+  <title>Research · Gwen (Jiaqing) Guan</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Gwen (Jiaqing) Guan</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+    <main>
+    <section class="research">
+      <h1>Research</h1>
+      <article id="surfaces">
+        <h2>Geometry-Aware Representation Learning for Native NURBS Surfaces</h2>
+        <p class="authors">Shuming Zhang, <strong>Gwen Guan</strong>, Xiaodong Wang, and Pingan Tan</p>
+        <p class="venue"><cite>Pacific Graphics 2026 – Conference Papers and Posters</cite> · The Eurographics Association, 2026</p>
+        <p class="summary">A curved CAD surface is often sampled on a grid before a model learns from it. We trained an autoencoder on the parameters that define the surface itself. It encodes the knot vectors and weighted control points separately, then uses them to reconstruct the surface. In our experiments, it reconstructed shapes more accurately than a fixed-resolution grid baseline, and most outputs were valid NURBS surfaces.</p>
+        <a class="paper-link" href="https://doi.org/10.2312/pg.20261077" aria-label="Published abstract and paper on NURBS surfaces">Published abstract and paper</a>
+        <figure class="surface-example">
+          <img src="surface.png" alt="Two families of curves trace a smooth CAD surface.">
+          <figcaption>An example NURBS surface</figcaption>
+        </figure>
+      </article>
+      <article id="mesh-quality">
+        <h2>Deep Learning-Based Mesh Quality Prediction for CAD Model Defeaturing</h2>
+        <p class="authors">Shuming Zhang and <strong>Gwen Guan</strong></p>
+        <p class="venue"><cite>ICMAE 2025</cite> · Proceedings published in 2026, pp. 565–573</p>
+        <p class="summary">Small features and geometric defects in a CAD model can produce poorly shaped tetrahedra when the part is meshed for simulation. We built a dataset pairing local geometry with measurements of mesh quality, then trained a neural network to predict quality from the CAD model. The predictions help engineers decide which features to simplify first.</p>
+        <a class="paper-link" href="https://doi.org/10.3233/ATDE260079" aria-label="Published abstract and paper on mesh quality">Published abstract and paper</a>
+        <figure class="poster-photo">
+          <a href="icmae-rome.jpg"><img src="icmae-rome.jpg" width="1280" height="1707" loading="lazy" alt="Gwen holding her poster presentation certificate in front of the CAD mesh quality poster."></a>
+          <figcaption>With Prof. Ian McAndrew, Conference Chair of ICMAE 2025, in Rome, Italy.</figcaption>
+        </figure>
+      </article>
+    </section>
+    </main>
+    <footer>© 2026 Gwen (Jiaqing) Guan</footer>
+  </div>
+</body>
+</html>
